@@ -17,7 +17,7 @@ Software Engineer passionate about building scalable web applications, solving r
 -  Backend Development Enthusiast
 -  Building AI-powered Applications
 -  Currently learning System Design & Advanced Backend
--  Solved **250+ DSA Problems**
+-  Solved **300+ DSA Problems**
 -  Interested in Software Engineering, AI & Cloud
 
 ---
