@@ -95,7 +95,7 @@ Software Engineer passionate about building scalable web applications, solving r
 
 #  Achievements
 
-🏅 250+ DSA Problems Solved
+🏅 300+ DSA Problems Solved
 
 🏅 Multiple EC-Council Certifications
 
